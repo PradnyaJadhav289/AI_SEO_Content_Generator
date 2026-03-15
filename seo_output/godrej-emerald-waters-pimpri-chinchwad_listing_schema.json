@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateListing",
+  "name": "Godrej Emerald Waters",
+  "description": "2, 3, 4 BHK apartments in Pimpri Chinchwad, Pune by Godrej Properties. Starting from Rs. 1.1 Cr.",
+  "url": "https://www.brickfolio.in/godrej-emerald-waters-pimpri-chinchwad-pid",
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "INR",
+    "availability": "https://schema.org/InStock"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Pimpri Chinchwad",
+    "addressRegion": "Pune",
+    "addressCountry": "IN"
+  },
+  "numberOfRooms": "2, 3, 4 BHK",
+  "floorSize": {
+    "@type": "QuantitativeValue",
+    "value": "790 - 1802 sqft",
+    "unitCode": "FTK"
+  },
+  "seller": {
+    "@type": "RealEstateAgent",
+    "name": "Brickfolio Pvt Ltd",
+    "url": "https://www.brickfolio.in",
+    "telephone": "+91-9730001119",
+    "description": "0% Brokerage Real Estate Sales & Marketing, Pune"
+  }
+}

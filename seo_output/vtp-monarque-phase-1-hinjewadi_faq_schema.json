@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the price range of VTP Monarque Phase 1 in Hinjewadi, Pune?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The price of VTP Monarque Phase 1 starts from Rs. 94 Lakh."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is the possession expected for VTP Monarque Phase 1?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The possession of VTP Monarque Phase 1 is expected in March 2027."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the RERA registration number of VTP Monarque Phase 1?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The RERA registration number of VTP Monarque Phase 1 is P52100067890."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the key amenities offered at VTP Monarque Phase 1?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "VTP Monarque Phase 1 offers amenities like sky lounge, infinity pool, co-working space, and EV charging."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to pay brokerage to buy a flat in VTP Monarque Phase 1 through Brickfolio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, Brickfolio offers 0% brokerage on VTP Monarque Phase 1, saving you thousands of rupees."
+      }
+    }
+  ]
+}

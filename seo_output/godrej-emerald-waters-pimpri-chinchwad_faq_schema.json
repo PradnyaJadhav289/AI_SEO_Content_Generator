@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the price range of Godrej Emerald Waters in Pimpri Chinchwad, Pune?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The price of Godrej Emerald Waters starts from Rs. 1.1 Cr."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the expected possession date of Godrej Emerald Waters?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The expected possession date is June 2027."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the RERA registration number of Godrej Emerald Waters?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The RERA registration number is P52100054321."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the key amenities offered at Godrej Emerald Waters?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Amenities include a waterfront clubhouse, jogging track, yoga deck, and multipurpose hall."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to pay brokerage to buy a flat at Godrej Emerald Waters through Brickfolio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, Brickfolio offers 0% brokerage to homebuyers, saving you thousands of rupees."
+      }
+    }
+  ]
+}
